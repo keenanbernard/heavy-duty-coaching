@@ -146,6 +146,12 @@ const coachingIncludes = [
 
 const testimonials = [
   {
+    name: 'Mandy',
+    initials: 'ML',
+    meta: 'Belize · 6 months of coaching',
+    body: "Keenan is an outstanding trainer. He's very knowledgeable about different exercises and techniques you can incorporate to improve your performance in order to build muscle. He is the type of trainer that understands what your goals are and does his best to help you achieve them. I highly recommend him if you're looking for someone that is passionate and knowledgeable about fitness!",
+  },
+  {
     name: 'Danai',
     initials: 'DH',
     meta: 'United Kingdom',
@@ -165,10 +171,11 @@ const testimonials = [
     body: "I had a great experience throughout my three months of gym training. The program included a balanced mix of upper- and lower-body workouts that helped improve my strength, endurance, and overall fitness. The trainer was supportive, knowledgeable, and consistently pushed me beyond my comfort zone to achieve the best results. The workouts were challenging but rewarding, and I noticed improvements in my strength, performance, and confidence. Overall, it was a great experience, and I highly recommend the training program to anyone looking to improve their fitness and achieve their goals.",
   },
   {
-    name: 'Mandy',
-    initials: 'ML',
-    meta: 'Belize · 6 months of coaching',
-    body: "Keenan is an outstanding trainer. He's very knowledgeable about different exercises and techniques you can incorporate to improve your performance in order to build muscle. He is the type of trainer that understands what your goals are and does his best to help you achieve them. I highly recommend him if you're looking for someone that is passionate and knowledgeable about fitness!",
+    name: 'Marcus',
+    initials: 'MB',
+    meta: 'Belize',
+    metaLink: { label: 'Program client', programIdx: 0 },
+    body: "Working out with Keenan has consistently brought out my best performance. He has a great balance of being supportive and encouraging while also knowing when to push you to get the most out of each workout. Every session I've had with him has been productive, challenging, worthwhile. I always walk away feeling like I've given my best effort and gotten the most out of the experience. I would highly recommend him to anyone looking for a knowledgeable, motivating, dedicated trainer.",
   },
 ]
 
@@ -227,9 +234,9 @@ export default function App() {
     setTIdx(i => i - 1)
   }
   function onTEnd() {
-    if (tIdx >= extT.length - 2) {
+    if (tIdx >= extT.length - 1) {
       setTAnim(false)
-      setTIdx(0)
+      setTIdx(1)
     } else if (tIdx <= 0) {
       setTAnim(false)
       setTIdx(extT.length - 2)
